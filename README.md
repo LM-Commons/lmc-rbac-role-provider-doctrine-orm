@@ -11,7 +11,7 @@ Doctrine ORM Role Provider for LmcRbac.
 
 ## Requirements
 
-- PHP 8.2 or higher
+- PHP 8.3 or higher
 - LmcRbac 2.0 or higher
 - Doctrine ORM 3.0 or higher
 

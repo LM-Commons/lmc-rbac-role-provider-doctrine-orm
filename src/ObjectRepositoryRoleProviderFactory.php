@@ -22,7 +22,6 @@ final class ObjectRepositoryRoleProviderFactory
      */
     public function __invoke(ContainerInterface $container): ObjectRepositoryRoleProvider
     {
-        /** @var ModuleOptions $moduleOptions */
         $moduleOptions = $container->get(ModuleOptions::class);
 
         /** @var string[]|class-string[] $options */

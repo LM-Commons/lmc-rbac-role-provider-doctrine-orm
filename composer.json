@@ -9,16 +9,16 @@
     }
   ],
   "require": {
-    "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+    "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
     "lm-commons/lmc-rbac": "^2.3",
-    "doctrine/persistence": "^3.0 || ^4.0"
+    "doctrine/persistence": "^3.3 || ^4.0"
   },
   "require-dev": {
     "doctrine/orm": "^3.5.8",
     "laminas/laminas-coding-standard": "^3.1",
     "phpunit/phpunit": "^12.5.45",
     "psalm/plugin-phpunit": "^1.0",
-    "symfony/cache": "^7.0 || ^8.0"
+    "symfony/cache": "^7.4 || ^8.0"
   },
   "suggest": {
     "doctrine/orm": "Needed to use lmc-rbac-role-provided-doctrine-orm. Doctrine will require further packages"

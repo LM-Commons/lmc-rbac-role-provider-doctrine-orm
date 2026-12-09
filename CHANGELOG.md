@@ -2,6 +2,28 @@
 
 All notable changes to this project are documented in this file.
 
+## 1.2.1 - TBD
+
+### Added
+
+- Nothing.
+
+### Changed
+
+- Nothing.
+
+### Deprecated
+
+- Nothing.
+
+### Removed
+
+- Nothing.
+
+### Fixed
+
+- Nothing.
+
 ## 1.1.1 - 2026-05-05
 
 ### Release Notes for [1.1.1](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/milestone/5)

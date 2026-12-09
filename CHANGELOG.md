@@ -24,6 +24,32 @@ All notable changes to this project are documented in this file.
 
 - Nothing.
 
+## 1.2.0 - 2026-12-07
+
+### Release Notes for [1.2.0](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/milestone/6)
+
+Feature release (minor)
+
+### 1.2.0
+
+- Total issues resolved: **3**
+- Total pull requests resolved: **5**
+- Total contributors: **1**
+
+#### Enhancement
+
+ - [29: Added support for PHP 8.6.](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/pull/29) thanks to @visto9259
+
+#### QA
+
+ - [26: Upgraded to psalm/plugin-phpunit 1.0. Removed explicit root dependenc&hellip;](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/pull/26) thanks to @visto9259
+ - [25: Removed config to ignore platform requirements for php 8.5 in CI](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/pull/25) thanks to @visto9259
+ - [24: Upgraded phpunit to v12](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/pull/24) thanks to @visto9259
+
+#### Dependencies
+
+ - [23: Dropped support for PHP 8.2.](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/pull/23) thanks to @visto9259
+
 ## 1.1.1 - 2026-05-05
 
 ### Release Notes for [1.1.1](https://github.com/LM-Commons/lmc-rbac-role-provider-doctrine-orm/milestone/5)
